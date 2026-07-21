@@ -4,7 +4,7 @@
 Haleema Sadia
 
 ## Internship
-ZeeOutsourcing BI Internship
+ZeeOutsourcing  Internship
 
 ## Assignment
 Week 3 – SQL Fundamentals (Easy, Medium & Hard Queries)
