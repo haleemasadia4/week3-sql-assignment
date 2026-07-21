@@ -4,7 +4,7 @@
 Haleema Sadia
 
 ## Internship
-CodeAlpha Power BI Internship
+ZeeOutsourcing BI Internship
 
 ## Assignment
 Week 3 – SQL Fundamentals (Easy, Medium & Hard Queries)
